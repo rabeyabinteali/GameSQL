@@ -1,0 +1,10 @@
+{
+  "name": "SQL Quest",
+  "short_name": "SQL Quest",
+  "description": "A gamified personal SQL practice platform.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0f17",
+  "theme_color": "#10131d"
+}
